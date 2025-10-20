@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Email Reminder App (Node.js + Express + MongoDB + Nodemailer)
 
 ## What this project contains
@@ -51,3 +52,6 @@
 
 ## That's it!
 Schedule reminders from the web form and the backend will send them at the scheduled time.
+=======
+# IBM-NJ-Email-Remainder-system
+>>>>>>> 9da0d0783ec88b341e63ae690e22cd7992ec163f
